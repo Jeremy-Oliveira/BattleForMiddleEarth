@@ -60,7 +60,3 @@ During development, I worked with Java, JavaFX, Maven and application structure,
 Developed as a personal learning project to improve my Java development skills.
 
 - GitHub: [@Jeremy-Oliveira](https://github.com/Jeremy-Oliveira)
-
----
-
-*Another step in my journey as a developer.*
